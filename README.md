@@ -6,7 +6,7 @@ Multi-Temporal Land Cover &amp; Urban Encroachment Monitoring in the Giza -Saqqa
 
 **Author:** Mahmoud Mohammed Ahmed Salem  
 **Academic Background:** B.Sc. in Geophysics (First in Division) & Pre-Master Coursework in Applied Geophysics, Zagazig University  
-**Portfolio:** [github.com/MAHMOUDSALEMGEO](https://github.com/MAHMOUDSALEMGEO)  
+**Portfolio:** [github.com/MAHMODSALEMGEO](https://github.com/MAHMODSALEMGEO)  
 
 ---
 
@@ -68,3 +68,4 @@ This Earth Observation and Machine Learning project quantifies multi-temporal la
 1. **Spectral-Topographic Reference Validation:** Reported accuracy (`99.4%`) measures agreement with held-out multi-index/elevation reference pools rather than an independent field GPS survey campaign.
 2. **Arid Limestone vs. Urban Confusion:** Dry carbonate plateau outcrops share high `SWIR1` and `Red` reflectance with concrete and asphalt; incorporating `Copernicus 30 m DEM` elevation substantially reduced desert plateau misclassification, though minor edge confusion can persist along quarry/road borders.
 3. **Optical Sensor Constraints:** Multispectral `20 m` imagery captures *surface* urban expansion and water/moisture extent, whereas subsurface groundwater table monitoring and millimeter-scale land subsidence require piezometric networks and SAR interferometry (`InSAR`).
+4. **Spatial Autocorrelation in Random Split:** Because the 70/30 stratified train-test split draws pixels randomly across the study area, the 99.4% validation accuracy may be optimistically influenced by spatial autocorrelation between nearby pixels rather than representing an independent GPS field survey or spatially blocked validation
